@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@import "../styles/tokens.css" layer(base);
+@import "../styles/motion.css" layer(base);
+
+@theme inline {
+  --color-brand: #ff385c;
+  --font-sans: var(--font-body);
+}
